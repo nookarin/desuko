@@ -1,13 +1,13 @@
 version: 0.3.0
 files:
   - url: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
-    sha512: XynHWEkxeTRx5oiH23ltCTFpePSaKbaV4TtyApDc2iOtBCuSwlw2+maVeGwCuQpE44sB10OduACe+rdEh6H0cQ==
-    size: 126932670
+    sha512: g4IS+R/h6FAWZ0oRqndYFaxW8iCwrfVUuH8n1gZ+/AJM5eVWhWYDqgJehPbYcTkCA8awxOx2Omf3i/PubFa/wg==
+    size: 125998202
 path: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
-sha512: XynHWEkxeTRx5oiH23ltCTFpePSaKbaV4TtyApDc2iOtBCuSwlw2+maVeGwCuQpE44sB10OduACe+rdEh6H0cQ==
+sha512: g4IS+R/h6FAWZ0oRqndYFaxW8iCwrfVUuH8n1gZ+/AJM5eVWhWYDqgJehPbYcTkCA8awxOx2Omf3i/PubFa/wg==
 releaseNotes: |
   • Replace the Windows taskbar (optional, off by default): Settings → General → "Replace the Windows taskbar", or the tray checkbox. Desuko shows its own bar at the bottom or top of your main screen with Start, pinned apps, one button per open window, a clock and Show desktop. Maximized windows stop at the bar. The Windows taskbar is only auto-hidden, never closed, and comes back when you turn the option off, quit Desuko, or start it again after a crash.
   • Widgets first: a fresh profile now opens Clock, Calendar, Weather and To-do list side by side. The character, chat and other AI widgets stay closed until you open them from the launcher, Home, the tray or Settings. Existing layouts come back as they were.
   • The launcher and Home list utility widgets first, and Home has a Widgets section with an open or closed switch for each one.
   • Widget grid and toolbar tweaks.
-releaseDate: '2026-12-15T05:03:36.461Z'
+releaseDate: '2026-12-15T05:06:48.492Z'
