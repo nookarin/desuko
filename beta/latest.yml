@@ -1,16 +1,13 @@
-version: 0.2.0
+version: 0.3.0
 files:
-  - url: https://github.com/nookarin/desuko/releases/download/v0.2.0/Desuko-Setup-0.2.0.exe
-    sha512: qCgoysnShKlXGPn0UXV9ONq2DS8AQg5oM5L+NvhouC0rpJsXxcQ+kceETR3ylLehN/FkqfYwe4wElPrtJdRBbg==
-    size: 126906388
-path: https://github.com/nookarin/desuko/releases/download/v0.2.0/Desuko-Setup-0.2.0.exe
-sha512: qCgoysnShKlXGPn0UXV9ONq2DS8AQg5oM5L+NvhouC0rpJsXxcQ+kceETR3ylLehN/FkqfYwe4wElPrtJdRBbg==
+  - url: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
+    sha512: XynHWEkxeTRx5oiH23ltCTFpePSaKbaV4TtyApDc2iOtBCuSwlw2+maVeGwCuQpE44sB10OduACe+rdEh6H0cQ==
+    size: 126932670
+path: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
+sha512: XynHWEkxeTRx5oiH23ltCTFpePSaKbaV4TtyApDc2iOtBCuSwlw2+maVeGwCuQpE44sB10OduACe+rdEh6H0cQ==
 releaseNotes: |
-  • Desuko now has one main window. Click the tray icon (or "Open Desuko") to see Home: what your companion is doing, a quick character switch, your recent chats (open, delete or start a new one) and the status of everything else. Every setting is in the same window's sidebar.
-  • Hide widgets: a small eye button that hides every unpinned widget and brings them back. Pinned widgets stay. Find it in widget mode's launcher, or use the tray's "Hide unpinned widgets".
-  • Local models now say what they need: RAM to run on the processor alone, video memory for a graphics card, and whether a graphics card is recommended.
-  • Media controller: a new Media widget shows what is playing on your PC (title, artist, app) with previous, play/pause and next (launcher or tray → Media controller).
-  • The character reacts to music and video with two new states. Mochi has placeholder animations for now. Turn it off in Settings → General → "React to music and video". What you play stays on your PC.
-  • Sign in with OpenRouter: Settings → AI providers → OpenRouter opens your browser, you approve, and Desuko gets a key for your own OpenRouter account. No key to paste, and one account reaches models from many companies.
-  • Fixed: "Show character" in the tray did nothing after the character had been closed.
-releaseDate: '2026-11-18T10:29:26.427Z'
+  • Replace the Windows taskbar (optional, off by default): Settings → General → "Replace the Windows taskbar", or the tray checkbox. Desuko shows its own bar at the bottom or top of your main screen with Start, pinned apps, one button per open window, a clock and Show desktop. Maximized windows stop at the bar. The Windows taskbar is only auto-hidden, never closed, and comes back when you turn the option off, quit Desuko, or start it again after a crash.
+  • Widgets first: a fresh profile now opens Clock, Calendar, Weather and To-do list side by side. The character, chat and other AI widgets stay closed until you open them from the launcher, Home, the tray or Settings. Existing layouts come back as they were.
+  • The launcher and Home list utility widgets first, and Home has a Widgets section with an open or closed switch for each one.
+  • Widget grid and toolbar tweaks.
+releaseDate: '2026-12-15T05:03:36.461Z'
