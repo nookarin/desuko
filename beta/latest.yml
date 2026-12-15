@@ -1,17 +1,18 @@
-version: 0.4.0
+version: 0.5.0
 files:
-  - url: https://github.com/nookarin/desuko/releases/download/v0.4.0/Desuko-Setup-0.4.0.exe
-    sha512: knf3WhdN3hrj6kRdjOF+uhGSPh3/pq8L+XdvhuSJQ8W2HbebAWT8+5sXK/X+E7F9+1+0M+FZmwZ6gHK8CryGXg==
-    size: 126983049
-path: https://github.com/nookarin/desuko/releases/download/v0.4.0/Desuko-Setup-0.4.0.exe
-sha512: knf3WhdN3hrj6kRdjOF+uhGSPh3/pq8L+XdvhuSJQ8W2HbebAWT8+5sXK/X+E7F9+1+0M+FZmwZ6gHK8CryGXg==
+  - url: https://github.com/nookarin/desuko/releases/download/v0.5.0/Desuko-Setup-0.5.0.exe
+    sha512: 4EIkNASpaqgUBSY8zXn3HtrBGvhc6MwAVUm5jtYFuHKL+OhI79rwIvUE4pafdaL75y11hjKkgIvOGqsTIabVbw==
+    size: 127023760
+path: https://github.com/nookarin/desuko/releases/download/v0.5.0/Desuko-Setup-0.5.0.exe
+sha512: 4EIkNASpaqgUBSY8zXn3HtrBGvhc6MwAVUm5jtYFuHKL+OhI79rwIvUE4pafdaL75y11hjKkgIvOGqsTIabVbw==
 releaseNotes: |
-  • Live wallpaper (optional, off by default): Settings → Personalize → Live wallpaper. Use a video, an image (GIF and others) or a web page as your wallpaper, one per monitor, drawn behind the desktop icons. It stops while a window covers the screen, on battery and while the PC is locked. Web pages run closed off from the network and from Desuko.
-  • Colors from your wallpaper (optional): Settings → Appearance. Desuko can take the accent, and light or dark, from your wallpaper, and follow an animated one.
-  • Color shift: the accent can slowly turn through the rainbow (slow, medium or fast). Text stays readable at every color.
-  • Liquid glass now works: Full glass shows a blurred copy of your wallpaper behind each widget, and Lite is see-through with a glossy edge. Lowering a widget's opacity fades its panel but keeps the text readable.
-  • Performance widget: a new Top programs view ranks programs by CPU, memory or GPU (top 3, 5 or 10).
-  • Replace the Windows taskbar now hides the Windows taskbar completely, with a new Settings → Personalize → Taskbar page (height, icons, clock and more). Everything comes back when you turn it off, quit Desuko, or start it again after a crash.
-  • Settings sidebar is grouped (General, Personalize, AI, About, Other) and has a search box.
-  • Fixed: widgets sometimes did not appear at launch until you pressed Hide / Show widgets.
-releaseDate: '2026-12-15T11:25:02.711Z'
+  • Top status bar (optional, off by default): Settings → Personalize → Status bar. A slim strip with the time, date, network, sound, battery, a settings button and a text of your own. Put it on the top or bottom edge, auto-hide it, and choose where each item goes.
+  • Taskbar looks: a floating bar that folds away like auto-hide, a shorter bar placed at the start, center or end, any of the four edges, and ready-made looks (Windows, macOS dock, KDE Plasma, GNOME). Also running-app markers, button shapes, icon zoom, outline, shadow and taskbar labels (icon, name or both). Sharper app icons.
+  • Taskbar on the top edge can merge with the top bar into one bar.
+  • Taskbar can rest as one small icon (optional): the icon opens into the full bar on a click or on hover, and you choose a different symbol for resting, under the pointer and open.
+  • Keep the Windows tray (optional): the Windows clock and tray icons stay visible at the end of the Desuko taskbar. Needs the bar on the same edge as the Windows taskbar.
+  • Taskbar position is looked after: it fixes itself when Windows moves things, and Settings has a Fix position button and a copyable details report (also in the tray menu).
+  • Fixed: the top bar sat one step too low after Windows started, until you changed a setting.
+  • Widgets: a Widgets page in Settings to hide or show each one, lock them in place, and change their corner radius, outline and shadow. Top programs is now its own widget.
+  • Live wallpaper fix: it no longer shows a black screen.
+releaseDate: '2026-12-15T17:59:56.933Z'
