@@ -1,13 +1,17 @@
-version: 0.3.0
+version: 0.4.0
 files:
-  - url: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
-    sha512: g4IS+R/h6FAWZ0oRqndYFaxW8iCwrfVUuH8n1gZ+/AJM5eVWhWYDqgJehPbYcTkCA8awxOx2Omf3i/PubFa/wg==
-    size: 125998202
-path: https://github.com/nookarin/desuko/releases/download/v0.3.0/Desuko-Setup-0.3.0.exe
-sha512: g4IS+R/h6FAWZ0oRqndYFaxW8iCwrfVUuH8n1gZ+/AJM5eVWhWYDqgJehPbYcTkCA8awxOx2Omf3i/PubFa/wg==
+  - url: https://github.com/nookarin/desuko/releases/download/v0.4.0/Desuko-Setup-0.4.0.exe
+    sha512: knf3WhdN3hrj6kRdjOF+uhGSPh3/pq8L+XdvhuSJQ8W2HbebAWT8+5sXK/X+E7F9+1+0M+FZmwZ6gHK8CryGXg==
+    size: 126983049
+path: https://github.com/nookarin/desuko/releases/download/v0.4.0/Desuko-Setup-0.4.0.exe
+sha512: knf3WhdN3hrj6kRdjOF+uhGSPh3/pq8L+XdvhuSJQ8W2HbebAWT8+5sXK/X+E7F9+1+0M+FZmwZ6gHK8CryGXg==
 releaseNotes: |
-  • Replace the Windows taskbar (optional, off by default): Settings → General → "Replace the Windows taskbar", or the tray checkbox. Desuko shows its own bar at the bottom or top of your main screen with Start, pinned apps, one button per open window, a clock and Show desktop. Maximized windows stop at the bar. The Windows taskbar is only auto-hidden, never closed, and comes back when you turn the option off, quit Desuko, or start it again after a crash.
-  • Widgets first: a fresh profile now opens Clock, Calendar, Weather and To-do list side by side. The character, chat and other AI widgets stay closed until you open them from the launcher, Home, the tray or Settings. Existing layouts come back as they were.
-  • The launcher and Home list utility widgets first, and Home has a Widgets section with an open or closed switch for each one.
-  • Widget grid and toolbar tweaks.
-releaseDate: '2026-12-15T05:06:48.492Z'
+  • Live wallpaper (optional, off by default): Settings → Personalize → Live wallpaper. Use a video, an image (GIF and others) or a web page as your wallpaper, one per monitor, drawn behind the desktop icons. It stops while a window covers the screen, on battery and while the PC is locked. Web pages run closed off from the network and from Desuko.
+  • Colors from your wallpaper (optional): Settings → Appearance. Desuko can take the accent, and light or dark, from your wallpaper, and follow an animated one.
+  • Color shift: the accent can slowly turn through the rainbow (slow, medium or fast). Text stays readable at every color.
+  • Liquid glass now works: Full glass shows a blurred copy of your wallpaper behind each widget, and Lite is see-through with a glossy edge. Lowering a widget's opacity fades its panel but keeps the text readable.
+  • Performance widget: a new Top programs view ranks programs by CPU, memory or GPU (top 3, 5 or 10).
+  • Replace the Windows taskbar now hides the Windows taskbar completely, with a new Settings → Personalize → Taskbar page (height, icons, clock and more). Everything comes back when you turn it off, quit Desuko, or start it again after a crash.
+  • Settings sidebar is grouped (General, Personalize, AI, About, Other) and has a search box.
+  • Fixed: widgets sometimes did not appear at launch until you pressed Hide / Show widgets.
+releaseDate: '2026-12-15T11:25:02.711Z'
